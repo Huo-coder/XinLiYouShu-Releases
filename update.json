@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "xinliyoushu-4.apk",
-  "notes": "新增银雾玻璃和夜幕玻璃外观，柔化结余卡片、悬浮底栏和明细面板。新版内置官网更新地址，保留原有工资、预算和外观偏好。"
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "xinliyoushu-5.apk",
+  "notes": "悬浮底栏和快捷菜单更通透，玻璃色调可调。租房地图改用青蓝分区，突出线路、换乘站和沿线租金。可在设置中选择照片作为背景，调节浓度或随时移除。"
 }
