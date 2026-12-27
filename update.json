@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "apkUrl": "xinliyoushu-10.apk",
-  "notes": "默认改为纯色背景。首页新增三项免费 VIP 体验，可比较 Offer、按存款目标倒推月薪、估算应急金能用多久。已内置官方更新地址，启动时自动检查。安装本版后，遇到慢速连接会尝试官网并行续传。旧版若超时，可在官网选择「弱网分段下载」覆盖安装。",
-  "apkSize": 4748640,
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "apkUrl": "xinliyoushu-11.apk",
+  "notes": "首页和左上角菜单统一使用「更多功能」入口。可直接打开 Offer 对比、目标存款倒推工资和应急金测算，原有试算记录继续保留。",
+  "apkSize": 4748637,
   "partSize": 524288
 }
