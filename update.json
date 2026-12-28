@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8.1",
-  "apkUrl": "xinliyoushu-14.apk",
-  "notes": "新装或未改过工资时默认月薪为 8,000 元，手动填写后升级沿用个人工资。无修改标记的旧示例 15,000 元将改为 8,000 元。Offer 对比支持三份工作同屏比较、谈薪试算、通勤时薪和 36 个月回本曲线。",
-  "apkSize": 4789597,
-  "partSize": 131072
+  "versionCode": 15,
+  "versionName": "1.8.2",
+  "apkUrl": "xinliyoushu-15.apk",
+  "notes": "人生财富模拟器的调节按钮和滑块更紧凑了。每次调薪新增 8% 和 10% 快捷选项，滑块范围扩大到 -5% 至 15%，仍可手动输入更精确的比例。",
+  "apkSize": 4781425,
+  "partSize": 0
 }
