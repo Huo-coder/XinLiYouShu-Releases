@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.1",
-  "apkUrl": "xinliyoushu-11.apk",
-  "notes": "首页和左上角菜单统一使用「更多功能」入口。可直接打开 Offer 对比、目标存款倒推工资和应急金测算，原有试算记录继续保留。",
-  "apkSize": 4748637,
+  "versionCode": 12,
+  "versionName": "1.7.0",
+  "apkUrl": "xinliyoushu-12.apk",
+  "notes": "「更多功能」新增人生财富模拟器。调整薪资与开支，拖动跳槽、停工、买房等事件，逐月对照可用资金、净资产与结余。四项工具均支持全屏操作，Offer 对比、目标存款和应急金可带入模拟器。",
+  "apkSize": 4769119,
   "partSize": 524288
 }
