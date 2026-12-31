@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "travel-1.apk",
-  "notes": "可规划每日行程，分别设置交通、酒店、餐饮、门票和其他预算，支持手填价格区间。",
-  "apkSize": 152488,
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "travel-2.apk",
+  "notes": "新增多站环线和单程规划。可指定总天数和各站停留天数，勾选沿途景点后生成每日行程。支持逐段编辑交通、逐日修改食宿费用和备注。保留原有单城行程。",
+  "apkSize": 164778,
   "partSize": 0
 }
